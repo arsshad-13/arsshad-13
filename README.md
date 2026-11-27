@@ -4,38 +4,38 @@
   <img src="https://komarev.com/ghpvc/?username=arsshad-13&label=Profile%20Views&color=7C3AED&style=flat" alt="Profile views" />
 </p>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=8B5CF6&vCenter=true&width=1000&lines=Selected+for+Associate+Support+Engineer+%40+Blue+Yonder;Full-Stack+Developer+%7C+AI%2FML+Enthusiast;Building+Intelligent+%26+Scalable+Applications;Exploring+Software+Engineering+%26+Automation;Turning+Ideas+Into+Real-World+Solutions)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=500&color=8B5CF6&vCenter=true&width=1000&lines=Selected+Associate+Support+Engineer+%40+Blue+Yonder;Full-Stack+Developer+%7C+AI%2FML+Enthusiast;Building+Practical+%26+Scalable+Applications;Exploring+Intelligent+Automation+%26+Software+Engineering;Turning+Ideas+Into+Real-World+Solutions)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Arsshad M.**, an Information Technology student at **Sri Ramakrishna Engineering College** and an aspiring software engineer passionate about building practical, technology-driven solutions.
+I'm **Arsshad M.**, a final-year **B.Tech Information Technology** student at **Sri Ramakrishna Engineering College** and an aspiring software engineer who enjoys building practical, technology-driven solutions.
 
-I've been **selected for the Associate Support Engineer role at Blue Yonder** and am excited to begin the next chapter of my professional journey. Previously, I gained industry exposure as a Software Development Intern at **Techvolt Software Pvt. Ltd.**
+I've been **selected for the Associate Support Engineer role at Blue Yonder**. I'm looking forward to starting this professional chapter, learning from real-world engineering challenges, and growing in enterprise software and application support. Previously, I gained industry experience as a Software Development Intern at **Techvolt Software Pvt. Ltd.**
 
-My interests span **Full-Stack Development, Artificial Intelligence, Machine Learning, Data Science, and Software Engineering**. I enjoy taking ideas from concept to implementation—designing applications, integrating intelligent capabilities, and solving real-world problems through technology.
+My interests include **Full-Stack Development, Artificial Intelligence, Machine Learning, Data Science, and Software Engineering**. I enjoy taking ideas from concept to implementation—building user-facing applications, integrating backend services, experimenting with intelligent workflows, and solving practical problems.
 
-I value continuous learning, thoughtful engineering, and building software that is useful, reliable, and maintainable.
+I value continuous learning, clear communication, thoughtful debugging, and software that is useful, reliable, and maintainable.
 
 ---
 
 ## 💼 Professional Journey
 
 - 🚀 **Selected — Associate Support Engineer, Blue Yonder**
-- 💻 **Former Software Development Intern — Techvolt Software Pvt. Ltd.**
-- 🎓 **Information Technology — Sri Ramakrishna Engineering College**
-- 📚 Research work in explainable AI for financial advisory systems and acoustic analysis for respiratory health.
+- 💻 **Software Development Intern — Techvolt Software Pvt. Ltd.**
+- 🎓 **B.Tech Information Technology — Sri Ramakrishna Engineering College**
+- 🔬 Research interests in explainable AI, financial technology, and acoustic analysis.
 
 ---
 
 ## 🧠 Current Focus
 
 - Strengthening Data Structures & Algorithms and problem-solving.
-- Building reliable, scalable full-stack applications.
+- Building reliable full-stack and business management applications.
 - Exploring applied AI/ML, agentic workflows, and intelligent automation.
-- Improving software engineering practices, debugging, and system design.
-- Learning through hands-on projects and continuous experimentation.
+- Improving debugging, application troubleshooting, and software engineering practices.
+- Learning enterprise systems, APIs, databases, and deployment workflows.
 
 ---
 
@@ -70,45 +70,60 @@ I value continuous learning, thoughtful engineering, and building software that 
 
 ## 🚀 Featured Projects
 
-### 1. [Explainable AI-Driven Loan Advisory System](https://github.com/kishan0818/Explainable-AI-Driven-MLOps-Framework-for-Fair-Loan-Advisory)
-An AI-driven financial advisory solution designed to support fairer, more explainable loan decision-making by combining machine learning, model insights, and a full-stack application.
+### 🛒 [Smart Supermarket Management System](https://github.com/arsshad-13/smart-supermarket-management-system)
+A full-stack supermarket management solution covering product and category management, suppliers, procurement, inventory movements, barcode generation, point-of-sale billing, invoices, reports, and tenant-aware operations.
 
-**Tech:** Python, Random Forest, SMOTE, FastAPI, Next.js, Supabase.
+**Tech:** React, Material UI, Python, FastAPI, PostgreSQL, SQLAlchemy, JWT.
 
-### 2. [AutoDS AI — Autonomous Data Scientist](https://github.com/arsshad-13/autods-ai)
-An AutoML platform designed to streamline data science workflows, including data preparation, feature engineering, model selection, hyperparameter tuning, and model evaluation.
+### 🤖 [AutoDS AI — Autonomous Data Scientist](https://github.com/arsshad-13/autods-ai)
+An AutoML-oriented platform designed to streamline data science workflows, with a FastAPI backend and a modern Next.js frontend.
 
-**Tech:** Python, FastAPI, Next.js, PostgreSQL, AutoGluon, MLflow, Optuna.
+**Tech:** Python, FastAPI, SQLAlchemy, PostgreSQL, Next.js, React, Tailwind CSS, shadcn/ui.
 
-### 3. [AI Cyber Triage](https://github.com/kishan0818/CyberTriage)
-A machine-learning-powered cybersecurity project focused on network threat analysis and supporting security triage.
-
-**Tech:** Python, Machine Learning, Cybersecurity.
-
-### 4. [MailMind AI — AI-Powered Mail Application](https://github.com/arsshad-13/nebula-mail-ai-web-app)
-An AI-assisted email client integrated with Gmail, featuring natural-language email drafting, intelligent search and navigation, context-aware replies, and real-time mailbox synchronization. AI-initiated sending includes a human confirmation step.
+### ✉️ [MailMind AI — AI-Powered Mail Application](https://github.com/arsshad-13/nebula-mail-ai-web-app)
+An AI-assisted email client connected to real Gmail accounts. Features include inbox and sent mail, AI-assisted drafting and search, context-aware replies and forwards, human confirmation before AI-initiated sending, and real-time mailbox synchronization.
 
 **Tech:** Next.js, TypeScript, Gmail API, OAuth 2.0, OpenRouter AI, Google Cloud Pub/Sub, Server-Sent Events.
 
-### 5. Post-Discharge Patient Tracking & Appointment Scheduling System
+### 🎓 [Student Record Management System](https://github.com/arsshad-13/Student-Record-Management-System)
+A Java web application for managing student information, including administrator login and CRUD operations for student records with SQLite persistence.
+
+**Tech:** Java, JSP, Servlets, SQLite, Maven, HTML, CSS.
+
+### 🛡️ [AI Cyber Triage](https://github.com/kishan0818/CyberTriage)
+A machine-learning-oriented cybersecurity project focused on analyzing network threats and supporting security triage.
+
+**Tech:** Python, Machine Learning, Cybersecurity.
+
+### 📈 [AI Stress Detection in Virtual Meetings](https://github.com/arsshad-13/AiStressDetectioninVirtualMeetings)
+An exploratory project that examines stress-related signals during virtual meetings, including facial expressions, voice characteristics, and typing behavior. The repository describes simulated components as well as possible real-model integration.
+
+**Tech:** Python, Machine Learning, Data Analysis.
+
+### 🧩 [Agentic AI Document Agent Assessment](https://github.com/arsshad-13/matrimorphosis-agentic-ai-assessment)
+An agent-integration assessment involving document question answering, tool use, and observability. This is presented as an assessment project rather than a production product.
+
+**Tech:** Python, FastAPI, Gradio, Groq, Qdrant, SQLite, Docker, OpenTelemetry, Grafana.
+
+### 🏥 Post-Discharge Patient Tracking & Appointment Scheduling
 An industrial project developed for **Sri Ramakrishna Hospital, Coimbatore**, focused on post-discharge patient follow-up and appointment scheduling. Project details and source code are not publicly linked.
-
-### 6. AI Stress Monitor
-A machine-learning-based application exploring stress-related indicators and presenting analysis through an interactive dashboard.
-
-**Tech:** Python, Streamlit, Machine Learning.
-
-### 🌐 [Explore My Developer Portfolio](https://arsshad-portfolio.vercel.app/)
-Explore selected projects, technical skills, experience, research, and more.
 
 ---
 
-## 📚 Research & Publications
+## 🌐 Portfolio
+
+Explore my portfolio for selected projects, technical skills, experience, education, and research:
+
+**[arsshad-portfolio.vercel.app](https://arsshad-portfolio.vercel.app/)**
+
+---
+
+## 🔬 Research Interests
 
 - **Explainable AI-Driven MLOps Framework for Fair and Inclusive Loan Advisory Systems**
-- **Acoustics Framework For Respiratory Affliction Prognostics**
+- **Acoustics Framework for Respiratory Affliction Prognostics**
 
-My research interests include explainable AI, responsible machine learning, financial technology, and applied analytics.
+Research interests include explainable and responsible AI, financial technology, machine learning, and applied acoustic analytics. Publication and indexing details can be added here with their verified publication links.
 
 ---
 
@@ -125,7 +140,7 @@ My research interests include explainable AI, responsible machine learning, fina
 
 ---
 
-## 🌐 Let's Connect
+## 🤝 Let's Connect
 
 <p align="left">
   <a href="https://www.linkedin.com/in/arsshad-maheswaran-79a612300/">
